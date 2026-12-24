@@ -120,6 +120,7 @@ Processing Unit (GPU).
 
 > Tools for development and debugging WebGL
 
+* [Demosnack Browser Build Check](https://demosnack.com/browser-build-check) - Client-side ZIP inspector for Unity WebGL, Godot 4 HTML5, and JS game builds that flags missing `index.html`, Brotli/Gzip compression mismatches, SharedArrayBuffer `COOP`/`COEP` needs, and oversized assets without uploading files.
 * [Khronos Dev Tools](https://github.com/KhronosGroup/WebGLDeveloperTools) - Useful WebGL developer tools, intended to be used as an ES6 module.
 * [Spector.js](https://spector.babylonjs.com/) - Agnostic JavaScript framework for exploring and troubleshooting your WebGL scenes.
 * [WebGL GLSL Editor](https://marketplace.visualstudio.com/items?itemName=raczzalan.webgl-glsl-editor) - GLSL language support extension for Visual Studio Code.
